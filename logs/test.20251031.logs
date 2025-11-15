@@ -1,0 +1,51 @@
+INFO - 2025-10-31 23:08:31,194 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:08:31,195 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:08:31,195 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:08:31,196 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:08:31,196 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:08:31,197 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:08:31,198 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:08:33,236 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-31 23:10:37,265 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:10:37,266 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:10:37,266 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:10:37,267 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:10:37,267 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:10:37,267 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:10:37,270 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:10:39,303 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-31 23:11:17,021 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:11:17,021 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:11:17,021 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:11:17,022 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:11:17,022 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:11:17,022 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:11:17,023 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:11:19,041 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+ERROR - 2025-10-31 23:12:36,259 - readyaml.py:27 -[readyaml:get_testcase_yaml] - [./testcase/Single interface/addUser.yaml]文件未找到，请检查路径是否正确
+INFO - 2025-10-31 23:12:41,154 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:12:41,155 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:12:41,156 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:12:41,156 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:12:41,156 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:12:41,157 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:12:41,160 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:12:43,195 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-31 23:14:04,886 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:14:04,887 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:14:04,887 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:14:04,888 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:14:04,888 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:14:04,888 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:14:04,890 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:14:06,935 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-31 23:17:25,846 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-31 23:17:25,846 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-31 23:17:25,846 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-31 23:17:25,846 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-31 23:17:25,848 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-31 23:17:25,849 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-31 23:17:25,850 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-31 23:17:27,892 - sendrequest.py:120 -[sendrequest:send_request] - ConnectionError--连接异常
+ERROR - 2025-10-31 23:19:42,132 - readyaml.py:27 -[readyaml:get_testcase_yaml] - [./testcase/Single interface/addUser.yaml]文件未找到，请检查路径是否正确
+ERROR - 2025-10-31 23:27:08,619 - readyaml.py:28 -[readyaml:get_testcase_yaml] - [../testcase/Single interface/addUser.ya]文件未找到，请检查路径是否正确

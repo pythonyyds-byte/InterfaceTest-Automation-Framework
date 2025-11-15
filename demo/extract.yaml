@@ -1,0 +1,8 @@
+
+#动态读取这个token
+
+token: '8D38B8b88bdd74FD95EFC20D11c6F...'
+product_ids:
+  - '123456'
+  - '234567'
+  - '345678'

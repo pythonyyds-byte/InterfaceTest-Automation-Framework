@@ -1,0 +1,1176 @@
+INFO - 2025-11-01 14:50:49,676 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 14:50:49,678 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 14:50:49,678 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 14:50:49,678 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 14:50:49,678 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:49,679 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:49,680 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 14:50:49,701 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk3OTg0OSwianRpIjoiMGY2NzZhNjgtN2YwNy00ODhkLTgwOTMtNzcwNThhNGVkZDI0IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk3OTg0OSwiY3NyZiI6IjkzYTdmMTRlLThkZDYtNDc1Mi04NjIwLWQ1YmVlM2I0MTJkNiIsImV4cCI6MTc2MTk4MDc0OX0.Fi6SB91qAIQlpf__6J_64PS_8yuxg9ymtyGWds-YndQ', 'csrf_access_token': '93a7f14e-8dd6-4752-8620-d5bee3b412d6'}}
+INFO - 2025-11-01 14:50:49,701 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "6140913758128971280",
+  "token": "e5dEa8bD7ba5fDF1aceEF7AECd285",
+  "userId": "8796222323272651669"
+}
+
+INFO - 2025-11-01 14:50:49,703 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 14:50:49,705 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 14:50:49,706 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 14:50:49,706 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 14:50:49,708 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:49,710 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:49,754 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:50:49,754 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:50:49,754 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:49,754 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 14:50:49,756 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:49,757 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:49,760 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': 'e5dEa8bD7ba5fDF1aceEF7AECd285'}}
+INFO - 2025-11-01 14:50:49,771 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:50:49,774 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 14:50:49,775 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 14:50:49,775 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:49,792 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:49,800 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:49,813 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:50:49,814 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:50:49,814 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:49,815 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 14:50:49,815 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:49,815 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:49,816 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:50:49,826 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:49,827 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:50:49,828 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:50:49,828 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:49,832 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:49,840 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:49,853 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:50:49,853 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:50:49,853 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:49,854 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 14:50:49,854 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:49,854 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:49,856 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:50:49,910 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:49,913 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:50:49,914 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:50:49,914 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:49,920 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:49,930 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:49,950 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:50:49,950 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:50:49,952 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:49,952 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 14:50:49,953 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:49,953 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:49,954 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:50:49,981 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:49,983 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:50:49,984 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:50:49,984 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:49,988 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:49,999 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,012 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 14:50:50,012 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 14:50:50,012 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,012 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 14:50:50,013 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,013 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,014 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 14:50:50,023 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:50:50,026 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 14:50:50,027 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 14:50:50,027 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,032 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:50,039 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,051 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:50:50,052 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:50:50,052 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,052 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 14:50:50,053 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,053 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,055 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:50:50,076 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:50:50,077 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 14:50:50,078 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 14:50:50,078 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,081 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:50,091 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,106 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:50:50,106 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:50:50,107 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,107 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 14:50:50,108 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,108 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,110 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:50:50,120 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:50,122 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:50:50,123 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:50:50,123 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,128 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:50,135 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,148 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:50:50,149 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:50:50,149 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,149 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 14:50:50,149 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,149 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,151 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:50:50,162 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:50,163 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:50:50,164 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:50:50,164 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,168 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:50,178 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,192 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:50:50,192 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:50:50,193 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,193 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 14:50:50,193 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,193 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,205 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:50:50,208 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:50:50,208 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:50:50,209 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,214 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:50:50,227 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:50:50,242 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 14:50:50,242 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 14:50:50,243 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:50:50,244 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 14:50:50,244 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:50:50,244 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:50:50,246 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:50:50,257 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:50:50,259 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 14:50:50,260 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 14:50:50,260 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 14:50:50,262 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:50:50,266 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:23,902 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 14:53:23,903 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 14:53:23,904 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 14:53:23,904 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 14:53:23,905 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:23,906 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:23,907 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 14:53:23,960 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk4MDAwMywianRpIjoiNjdhZTQ3YzUtNDljOC00OTZjLTlkNjQtZTZjODQ0MTcwMjM1IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk4MDAwMywiY3NyZiI6IjBiZWQzMGI1LTUyNDQtNDQ5OS1iZTY1LTlkMDI0NDFlYWUzNCIsImV4cCI6MTc2MTk4MDkwM30.etNfj08It0auhCFJ5G8F8Sd5QlJ5x8Xaemk-ZMXrZUs', 'csrf_access_token': '0bed30b5-5244-4499-be65-9d02441eae34'}}
+INFO - 2025-11-01 14:53:23,960 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "4140913758110176843",
+  "token": "DEaef4a0Cf5d1cC0cfCbbac2aebCE",
+  "userId": "8796222323272651669"
+}
+
+INFO - 2025-11-01 14:53:23,969 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 14:53:23,972 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 14:53:23,975 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 14:53:23,976 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 14:53:23,979 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:23,981 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,053 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:24,054 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:24,055 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,056 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 14:53:24,057 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,058 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,060 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': 'DEaef4a0Cf5d1cC0cfCbbac2aebCE'}}
+INFO - 2025-11-01 14:53:24,077 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:24,080 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 14:53:24,081 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 14:53:24,081 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,151 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,202 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,235 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:24,236 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:24,240 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,241 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 14:53:24,242 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,242 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,246 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:24,269 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,272 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:24,274 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:24,275 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,286 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,305 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,328 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:24,329 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:24,330 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,331 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 14:53:24,332 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,333 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,336 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:24,356 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,359 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:24,361 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:24,362 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,373 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,391 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,416 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:24,417 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:24,418 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,419 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 14:53:24,420 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,421 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,423 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:24,453 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,455 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:24,456 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:24,457 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,466 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,484 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,508 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 14:53:24,509 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 14:53:24,509 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,509 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 14:53:24,510 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,511 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,513 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 14:53:24,547 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:24,550 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 14:53:24,551 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 14:53:24,551 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,561 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,582 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,602 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:24,603 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:24,604 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,605 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 14:53:24,605 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,605 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,608 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:53:24,625 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:24,627 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 14:53:24,628 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 14:53:24,629 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,639 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,662 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,685 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:24,686 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:24,687 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,688 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 14:53:24,689 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,689 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,693 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:53:24,710 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,714 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:24,715 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:24,716 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,724 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,741 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,758 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:24,759 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:24,760 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,761 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 14:53:24,762 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,763 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,766 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:53:24,780 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,783 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:24,784 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:24,785 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,794 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,810 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,828 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:24,829 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:24,829 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,831 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 14:53:24,832 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,832 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,850 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:24,853 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:24,853 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:24,855 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,863 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:24,887 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:24,906 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 14:53:24,907 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 14:53:24,908 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:24,909 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 14:53:24,909 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:24,910 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:24,913 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:53:24,944 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:24,947 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 14:53:24,948 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 14:53:24,950 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 14:53:24,952 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:24,959 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,201 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 14:53:43,203 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 14:53:43,204 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 14:53:43,204 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 14:53:43,205 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,206 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,207 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 14:53:43,257 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk4MDAyMywianRpIjoiOTQ1ZGJhOWQtMjc0ZS00NjIxLWIzMjktN2E0NjAwM2I5MDgyIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk4MDAyMywiY3NyZiI6IjYwMWE0NDQ2LWI3YjUtNDAwNS1hNzA5LTlmM2U4YzYyYmRlMCIsImV4cCI6MTc2MTk4MDkyM30.6246waZWw_GcOo5fWXNZGcWWxa4bB6QqNbNGJ-CZXZw', 'csrf_access_token': '601a4446-b7b5-4005-a709-9f3e8c62bde0'}}
+INFO - 2025-11-01 14:53:43,258 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "6140913758128971280",
+  "token": "09affA8DC4bB0eFC2a37dAa3cFbB6",
+  "userId": "8796222323272651669"
+}
+
+INFO - 2025-11-01 14:53:43,268 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 14:53:43,271 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 14:53:43,275 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 14:53:43,276 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 14:53:43,279 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,282 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,350 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:43,351 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:43,351 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,352 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 14:53:43,354 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,355 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,357 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': '09affA8DC4bB0eFC2a37dAa3cFbB6'}}
+INFO - 2025-11-01 14:53:43,377 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:43,380 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 14:53:43,382 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 14:53:43,383 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,447 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,468 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,491 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:43,492 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:43,494 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,495 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 14:53:43,499 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,500 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,504 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:43,529 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:43,532 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:43,534 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:43,535 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,546 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,565 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,587 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:43,588 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:43,589 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,589 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 14:53:43,590 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,590 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,592 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:43,609 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:43,612 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:43,613 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:43,614 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,623 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,644 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,676 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 14:53:43,677 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 14:53:43,679 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,680 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 14:53:43,681 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,682 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,686 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 14:53:43,704 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:43,708 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 14:53:43,709 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 14:53:43,709 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,721 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,747 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,773 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 14:53:43,774 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 14:53:43,775 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,775 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 14:53:43,776 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,777 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,780 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 14:53:43,802 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:43,805 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 14:53:43,805 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 14:53:43,807 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,816 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,832 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,848 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:43,849 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:43,849 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,850 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 14:53:43,850 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,851 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,853 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:53:43,871 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:43,873 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 14:53:43,874 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 14:53:43,875 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,881 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:43,909 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:43,938 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:43,939 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:43,941 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:43,941 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 14:53:43,942 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:43,943 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:43,946 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:53:43,972 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:43,976 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:43,977 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:43,978 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:43,994 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:44,020 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:44,045 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:44,047 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:44,048 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:44,049 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 14:53:44,050 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:44,050 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:44,054 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 14:53:44,077 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:44,081 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:44,082 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:44,083 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:44,093 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:44,121 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:44,149 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 14:53:44,151 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 14:53:44,152 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:44,152 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 14:53:44,153 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:44,154 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:44,174 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 14:53:44,176 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 14:53:44,177 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 14:53:44,178 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:44,187 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 14:53:44,212 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 14:53:44,244 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 14:53:44,246 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 14:53:44,247 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 14:53:44,248 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 14:53:44,248 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 14:53:44,250 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 14:53:44,255 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 14:53:44,274 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 14:53:44,278 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 14:53:44,280 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 14:53:44,281 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 14:53:44,284 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 14:53:44,296 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:44,943 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 15:05:44,943 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 15:05:44,944 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 15:05:44,944 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 15:05:44,944 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:44,945 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:44,946 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 15:05:44,978 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk4MDc0NCwianRpIjoiMWU0NTcxMTUtZThiYy00OWZjLWFkMDctY2I5NjVlYzQwM2JhIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk4MDc0NCwiY3NyZiI6IjRiMzY3ZjE5LTlhZDQtNDJhMC1hYWEzLWZmZDc0MDZlOWVhZCIsImV4cCI6MTc2MTk4MTY0NH0.-t2WV451qIEmnWDtrZjpczO2gu6Xqc-6R92V5Sgc8S0', 'csrf_access_token': '4b367f19-9ad4-42a0-aaa3-ffd7406e9ead'}}
+INFO - 2025-11-01 15:05:44,978 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "4140913758110176843",
+  "token": "6B0126Fcd861d8Fd0Dcc1A8efFdF9",
+  "userId": "6386300891540526574"
+}
+
+INFO - 2025-11-01 15:05:44,981 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 15:05:44,982 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 15:05:44,983 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 15:05:44,983 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 15:05:44,984 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:44,985 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,036 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:05:45,036 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:05:45,036 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,038 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 15:05:45,038 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,039 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,041 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': '6B0126Fcd861d8Fd0Dcc1A8efFdF9'}}
+INFO - 2025-11-01 15:05:45,053 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:05:45,055 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 15:05:45,056 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 15:05:45,056 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,075 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,083 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,094 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:05:45,094 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:05:45,095 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,095 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 15:05:45,096 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,096 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,097 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:05:45,107 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,109 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:05:45,109 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:05:45,109 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,114 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,120 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,135 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:05:45,135 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:05:45,135 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,136 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 15:05:45,136 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,136 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,137 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:05:45,146 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,148 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:05:45,149 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:05:45,149 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,153 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,162 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,175 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:05:45,175 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:05:45,176 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,176 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 15:05:45,176 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,176 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,178 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:05:45,209 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,210 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:05:45,211 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:05:45,211 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,215 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,223 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,236 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 15:05:45,237 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 15:05:45,238 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,239 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 15:05:45,239 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,239 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,241 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 15:05:45,272 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:05:45,274 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 15:05:45,275 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 15:05:45,275 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,281 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,290 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,304 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:05:45,305 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:05:45,306 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,306 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 15:05:45,306 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,307 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,308 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:05:45,317 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:05:45,319 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 15:05:45,319 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 15:05:45,320 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,324 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,332 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,343 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:05:45,344 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:05:45,344 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,344 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 15:05:45,344 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,345 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,345 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:05:45,355 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,356 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:05:45,356 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:05:45,357 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,361 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,368 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,382 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:05:45,382 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:05:45,383 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,383 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 15:05:45,383 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,383 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,385 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:05:45,413 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,415 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:05:45,415 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:05:45,416 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,420 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,429 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,441 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:05:45,441 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:05:45,442 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,442 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 15:05:45,442 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,442 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,451 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:05:45,452 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:05:45,454 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:05:45,454 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,458 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:05:45,465 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:05:45,479 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 15:05:45,479 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 15:05:45,480 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:05:45,480 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 15:05:45,480 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:05:45,480 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:05:45,481 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:05:45,490 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:05:45,491 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 15:05:45,492 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 15:05:45,492 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 15:05:45,494 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:05:45,498 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,505 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 15:06:14,505 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 15:06:14,505 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 15:06:14,506 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 15:06:14,506 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,506 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,508 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 15:06:14,527 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk4MDc3NCwianRpIjoiY2MwMGVlNTMtODI4Zi00OTIyLTk2NmYtMjRjOTc1YmY2NDkxIiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk4MDc3NCwiY3NyZiI6ImE0MTkwZjkzLWEwODctNDY3Zi05ZWEyLWEyYjUyMzAzZmMyNCIsImV4cCI6MTc2MTk4MTY3NH0.UoFWN1almvmNGETSnmL7SDDeqI4cCypXKvvV1wthOCE', 'csrf_access_token': 'a4190f93-a087-467f-9ea2-a2b52303fc24'}}
+INFO - 2025-11-01 15:06:14,527 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "6140913758128971280",
+  "token": "dFA6EF3CA1d3fBbcB19637dD08c4f",
+  "userId": "0911170163833641585"
+}
+
+INFO - 2025-11-01 15:06:14,530 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 15:06:14,531 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 15:06:14,532 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 15:06:14,532 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 15:06:14,533 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,534 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,573 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:14,575 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:14,575 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,576 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 15:06:14,576 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,576 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,578 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': 'dFA6EF3CA1d3fBbcB19637dD08c4f'}}
+INFO - 2025-11-01 15:06:14,587 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:14,590 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 15:06:14,590 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 15:06:14,591 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,605 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,612 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,624 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:14,624 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:14,625 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,625 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 15:06:14,625 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,626 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,626 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:14,636 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,637 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:14,637 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:14,638 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,643 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,650 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,663 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:14,663 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:14,663 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,664 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 15:06:14,664 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,664 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,666 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:14,675 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,677 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:14,677 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:14,677 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,682 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,689 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,699 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:14,700 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:14,700 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,700 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 15:06:14,700 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,700 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,702 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:14,710 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,712 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:14,712 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:14,713 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,717 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,729 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,739 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 15:06:14,740 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 15:06:14,740 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,740 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 15:06:14,740 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,740 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,742 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 15:06:14,765 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:14,767 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 15:06:14,767 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 15:06:14,768 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,772 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,778 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,789 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:14,790 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:14,791 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,791 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 15:06:14,792 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,792 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,794 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:06:14,801 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:14,803 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 15:06:14,803 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 15:06:14,803 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,808 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,818 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,835 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:14,835 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:14,836 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,836 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 15:06:14,837 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,837 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,839 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:06:14,850 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,851 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:14,852 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:14,852 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,856 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,865 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,877 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:14,877 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:14,878 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,878 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 15:06:14,878 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,879 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,880 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:06:14,909 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,911 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:14,911 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:14,912 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,916 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,924 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,936 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:14,936 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:14,936 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,937 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 15:06:14,937 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,937 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,950 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:14,952 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:14,952 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:14,953 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:14,957 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:14,966 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:14,979 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 15:06:14,979 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 15:06:14,980 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:14,980 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 15:06:14,981 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:14,981 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:14,982 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:06:14,991 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:14,993 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 15:06:14,993 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 15:06:14,994 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 15:06:14,995 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:15,000 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,124 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-11-01 15:06:46,125 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-11-01 15:06:46,125 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-11-01 15:06:46,126 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-11-01 15:06:46,126 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,126 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,127 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+INFO - 2025-11-01 15:06:46,149 - sendrequest.py:117 -[sendrequest:send_request] - cookie：{'Cookie': {'access_token_cookie': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc2MTk4MDgwNiwianRpIjoiYTNiZGU3ZjYtOGRjOS00MTc2LWJkNDctMDQ1ZDg3MWZmMjc3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6ImV4YW1wbGVfdXNlciIsIm5iZiI6MTc2MTk4MDgwNiwiY3NyZiI6IjI5ODAyYTM0LTc4MDEtNGE0MS04ZGNmLThjZmNmZGRmNjFiNCIsImV4cCI6MTc2MTk4MTcwNn0.GENUpCvyMLmvqNh6MA-3BOer9cgt95j4V8l_cxXTo1E', 'csrf_access_token': '29802a34-7801-4a41-8dcf-8cfcfddf61b4'}}
+INFO - 2025-11-01 15:06:46,149 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "登录成功",
+  "msg_code": 200,
+  "orgId": "6140913758128971280",
+  "token": "dB0fCfE4D6a310BcF8253aA21f942",
+  "userId": "6190012124804897424"
+}
+
+INFO - 2025-11-01 15:06:46,152 - apiutil.py:171 -[apiutil:extract_data] - 提取接口的返回值：
+INFO - 2025-11-01 15:06:46,154 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'error_code': 'none'}}, {'eq': {'msg': '登录成功'}}]
+INFO - 2025-11-01 15:06:46,155 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【None】,实际结果【[None]】
+INFO - 2025-11-01 15:06:46,155 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg': '登录成功'}，等于预期结果：{'msg': '登录成功'}
+INFO - 2025-11-01 15:06:46,156 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,158 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,218 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:46,218 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:46,219 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,219 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常新增用户
+INFO - 2025-11-01 15:06:46,219 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,220 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,222 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': 'dB0fCfE4D6a310BcF8253aA21f942'}}
+INFO - 2025-11-01 15:06:46,233 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "新增成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:46,235 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增成功'}}]
+INFO - 2025-11-01 15:06:46,235 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增成功】,实际结果【新增成功】
+INFO - 2025-11-01 15:06:46,236 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,258 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,266 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,279 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:46,279 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:46,280 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,280 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少token
+INFO - 2025-11-01 15:06:46,281 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,281 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,283 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:46,315 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,317 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:46,318 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:46,318 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,324 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,334 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,348 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:46,349 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:46,349 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,350 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数username
+INFO - 2025-11-01 15:06:46,350 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,350 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,352 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'password': 'tset6789890', 'role_id': 123456789, 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:46,365 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,368 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:46,368 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:46,369 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,375 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,386 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,400 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：新增用户
+INFO - 2025-11-01 15:06:46,400 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/addUser
+INFO - 2025-11-01 15:06:46,400 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,400 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效新增·缺少必填参数role_id
+INFO - 2025-11-01 15:06:46,400 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,402 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,402 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789890', 'dates': '2023-12-31', 'phone': 13800000000, 'token': None}}
+INFO - 2025-11-01 15:06:46,412 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "新增失败",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,414 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '新增失败'}}]
+INFO - 2025-11-01 15:06:46,414 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【新增失败】,实际结果【新增失败】
+INFO - 2025-11-01 15:06:46,414 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,419 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,430 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,444 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：修改用户
+INFO - 2025-11-01 15:06:46,445 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/updateUser
+INFO - 2025-11-01 15:06:46,445 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,445 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：正常修改用户信息
+INFO - 2025-11-01 15:06:46,446 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,446 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,448 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'username': 'testadduser', 'password': 'tset6789#$123', 'role_id': 89588181111112343, 'dates': '2023-12-31', 'phone': 13800000000}}
+INFO - 2025-11-01 15:06:46,478 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "更新成功",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:46,481 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'status_code': 200}}, {'contains': {'msg': '更新成功'}}]
+INFO - 2025-11-01 15:06:46,481 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【更新成功】,实际结果【更新成功】
+INFO - 2025-11-01 15:06:46,482 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,488 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,500 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,517 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:46,517 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:46,518 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,518 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效删除用户
+INFO - 2025-11-01 15:06:46,518 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,519 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,521 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:06:46,531 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "删除成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:46,535 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除成功'}}]
+INFO - 2025-11-01 15:06:46,536 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除成功】,实际结果【删除成功!】
+INFO - 2025-11-01 15:06:46,536 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,542 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,555 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,584 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:46,584 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:46,585 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,585 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid不存在
+INFO - 2025-11-01 15:06:46,585 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,586 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,588 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:06:46,605 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,608 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:46,609 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:46,609 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,615 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,625 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,640 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:46,640 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:46,641 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,641 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·userid为空
+INFO - 2025-11-01 15:06:46,642 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,642 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,644 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 1238393873922}}
+INFO - 2025-11-01 15:06:46,653 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,655 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:46,655 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:46,655 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,661 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,669 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,683 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：删除用户
+INFO - 2025-11-01 15:06:46,684 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/deleteUser
+INFO - 2025-11-01 15:06:46,684 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,685 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：无效删除用户·缺少必填参数
+INFO - 2025-11-01 15:06:46,685 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,685 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,696 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "msg": "删除失败，用户id不存在!",
+  "msg_code": 9001
+}
+
+INFO - 2025-11-01 15:06:46,698 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '删除失败'}}]
+INFO - 2025-11-01 15:06:46,698 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【删除失败】,实际结果【删除失败，用户id不存在!】
+INFO - 2025-11-01 15:06:46,698 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,703 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
+INFO - 2025-11-01 15:06:46,711 - conftest.py:21 -[conftest:start_test_and_end] - -------------接口测试开始--------------
+INFO - 2025-11-01 15:06:46,723 - sendrequest.py:145 -[sendrequest:run_main] - 接口名称：用户查询
+INFO - 2025-11-01 15:06:46,723 - sendrequest.py:146 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/queryUser
+INFO - 2025-11-01 15:06:46,724 - sendrequest.py:147 -[sendrequest:run_main] - 请求方式：POST
+INFO - 2025-11-01 15:06:46,724 - sendrequest.py:148 -[sendrequest:run_main] - 测试用例名称：有效查询用户
+INFO - 2025-11-01 15:06:46,724 - sendrequest.py:149 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-11-01 15:06:46,724 - sendrequest.py:150 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-11-01 15:06:46,726 - sendrequest.py:154 -[sendrequest:run_main] - 请求参数：{'data': {'user_id': 123839387391912}}
+INFO - 2025-11-01 15:06:46,754 - sendrequest.py:118 -[sendrequest:send_request] - 接口返回信息：{
+  "error_code": null,
+  "msg": "查询成功!",
+  "msg_code": 200
+}
+
+INFO - 2025-11-01 15:06:46,757 - assertions.py:172 -[assertions:assert_result] - yaml文件预期结果：[{'contains': {'msg': '查询成功'}}, {'eq': {'msg_code': 200}}]
+INFO - 2025-11-01 15:06:46,757 - assertions.py:45 -[assertions:contains_assert] - 字符串包含断言成功：预期结果【查询成功】,实际结果【查询成功!】
+INFO - 2025-11-01 15:06:46,758 - assertions.py:69 -[assertions:equal_assert] - 相等断言成功：接口实际结果：{'msg_code': 200}，等于预期结果：{'msg_code': 200}
+INFO - 2025-11-01 15:06:46,760 - assertions.py:200 -[assertions:assert_result] - 测试成功
+INFO - 2025-11-01 15:06:46,765 - conftest.py:23 -[conftest:start_test_and_end] - -------------接口测试结束--------------
